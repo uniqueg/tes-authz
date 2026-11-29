@@ -78,3 +78,4 @@ nav:
   - Contributing: contributing.md
   - Releases:
       - "0.1.0": releases/0.1.0.md
+      - "0.0.1rc1": releases/0.0.1rc1.md

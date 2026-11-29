@@ -1111,7 +1111,7 @@ wheels = [
 
 [[package]]
 name = "tes-authz-service"
-version = "0.1.0"
+version = "0.0.1rc1"
 source = { virtual = "." }
 
 [package.dev-dependencies]
