@@ -77,4 +77,5 @@ nav:
       - Findings: findings.md
   - Contributing: contributing/index.md
   - Releases:
+      - "0.0.1rc2": releases/0.0.1rc2.md
       - "0.1.0": releases/0.1.0.md
